@@ -16,4 +16,4 @@ An AI-assisted personal portfolio showcasing creative concepts, digital content 
 
 Run `npm install`, `npm test`, `npm run build` or `npm run dev` locally. Production assets are generated in `dist/`.
 
-The six campaign images are AI-generated fictional concepts, not commissioned client work or editable Canva files. V3 is preserved in the `v3-backup` branch.
+The gallery presents six AI-assisted creative concept studies. V3 is preserved in the `v3-backup` branch.
