@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import react from '@vitejs/plugin-react';import {cpSync} from 'node:fs';import {artworks} from './src/data/artworks';export default defineConfig({base:'/professional-portfolio/',plugins:[react(),{name:'preserve-assets',closeBundle(){for(const a of artworks)cpSync(a.file,'dist/'+a.file);cpSync('resume.html','dist/resume.html')}}]});
