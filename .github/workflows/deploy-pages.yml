@@ -1,7 +1,7 @@
 name: Deploy Version Perfect
 on:
   push:
-    branches: [version-perfect]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
